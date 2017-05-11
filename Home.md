@@ -148,8 +148,7 @@
     </ul>
 </ul>
 
-## Common Sources of Errors in the Data
+# References
 
-[Analysis of Data Errors in Clinical Research Databases](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2656002/)
-
-[Common Data Errors in Admission Files](https://research.collegeboard.org/services/aces/validity/common-data-errors)
+Collection of research papers, and reference material on the data quality algorithms, background studies, etc.
+can be found on the [Related Research and References Page](Related-Research-and-References).
