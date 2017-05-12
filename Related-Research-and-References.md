@@ -9,3 +9,7 @@
 [Wrong-Record, Wrong-Data Errors with Health IT Systems](https://www.ecri.org/Resources/In_the_News/PSONavigator_Data_Errors_in_Health_IT_Systems.pdf)
 
 [Error rates in a clinical data repository: lessons from the transition to electronic data transfer—a descriptive study](http://bmjopen.bmj.com/content/3/5/e002406)
+
+## Previous Work on Creating a Synthetic Patient Dataset
+
+[Patient Generator written in R based on NAMCS data](https://github.com/johnschrom/patient-data-generator)
