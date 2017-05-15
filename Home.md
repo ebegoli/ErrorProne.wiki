@@ -4,10 +4,10 @@
 
 # Implementation and reference data set
 
-###Goal: Implementing a Realistic Synthetic EMR Dataset
+Goal: Implementing a Realistic Synthetic EMR Dataset
 In order to successfully test our data quality algorithms, it is preferred, if not required, to have a realistic EMR dataset to test our algorithms on. This way we know that our algorithms we have tested will most likely work in production when the algorithms are running on real EMR data. Thus, we have two options. First, we can find and interact with a real EMR dataset. However, this is very unlikely due to privacy concerns that we would be allowed access to real EMR dataset. Thus, we are left with the second option of creating our own synthetic dataset.
 
-###Challenge: Creating realistic visits that include realistic correlations between diseases, comorbidities, time-dependent variables, lab values, and patient details. 
+Challenge: Creating realistic visits that include realistic correlations between diseases, comorbidities, time-dependent variables, lab values, and patient details. 
 Since realistic EMRs are comprised of thousands of -- often time-dependent -- variables, manually mimicking the quadratic number of correlations of these features in a synthetic dataset would be incredibly difficult and time-intensive, if not impossible. If we choose to manually engineer these correlations, then it would be helpful to determine exactly which diseases and which features will only be in our dataset, e.g a dataset of only two disease s -- Rheumatoid Arthritis and Prostate Cancer -- with the top 3 - 5 lab values and demographic information of each 
 disease. 
 
