@@ -52,7 +52,7 @@ In order to test the efficacy of our data quality algorithms, we first need a da
         <ul>
             <li> Lab Values: Flag records that do not fit correlation </li>
             <li> Potentially cluster outliers within cohorts that apply a strong weighting towards averages, e.g pregnant women lab values</li>
-            <li> Unlikely diagnoses and comorbidities<li>
+            <li> Unlikely diagnoses and comorbidities</li>
         </ul>
     <li> Mistyping </li>
 </ul>   
