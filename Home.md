@@ -4,6 +4,8 @@
 
 # Implementation and reference data set
 
+## Implementing an EMR Dataset
+
 ### Goal: Implementing a Realistic Synthetic EMR Dataset
 In order to successfully test our data quality algorithms, it is preferred, if not required, to have a realistic EMR dataset to test our algorithms on. This way we know that our algorithms we have tested will most likely work in production when the algorithms are running on real EMR data. Thus, we have two options. First, we can find and interact with a real EMR dataset. However, this is very unlikely due to privacy concerns that we would be allowed access to real EMR dataset. Thus, we are left with the second option of creating our own synthetic dataset.
 
@@ -21,6 +23,17 @@ In order to know exactly what kind of unique strings are possible,
 [here is a link](https://www.cdc.gov/nchs/data/ahcd/body_namcsopd.pdf) to a brochure of the NAMCS data that details exactly what is available. The first few years of the survey data include "Date of Birth" -- albeit only month and year -- that could help in identifying unique patients. Furthermore, "Zip Code" is only available via NCHS’ Research Data Center for which we can [submit a proposal](https://www.cdc.gov/rdc/leftbrch/presubmit.htm). 
 
 Another solution is obtaining access to MIMIC-III, a dataset which comprises over 58,000 hospital admissions for 38,645 adults and 7,875 neonates. The data spans June 2001 - October 2012. The database, although de-identified, still contains detailed information regarding the clinical care of patients, so must be treated with appropriate care and respect. [Obtaining access](https://mimic.physionet.org/gettingstarted/access/) appears to be fairly straightforward. 
+
+## Generating Errors
+
+### Goal: To create a generative model that generates errors within an EMR dataset 
+
+In order to test the efficacy of our data quality algorithms, we first need a dataset that has data quality problems, or errors. Having an erroneous, experimental dataset, will allow us to measure the efficacy of our data quality algorithms when compared to the error-free EMR dataset.
+
+<strong>Errors to be generated: </strong>
+<ul>
+<li>Impossible Values</li>
+</ul>   
 
 ## Reference data sets
 
