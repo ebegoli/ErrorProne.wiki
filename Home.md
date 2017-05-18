@@ -32,7 +32,29 @@ In order to test the efficacy of our data quality algorithms, we first need a da
 
 <strong>Errors to be generated: </strong>
 <ul>
-<li>Impossible Values</li>
+    <li>Impossible values</li>
+    <ul>
+        <li> Clinical Dates that Fall on a Sunday</li>
+        <li> Out of Order Dates, e.g Diagnosis Date before Birth Date</li>
+        <li> Impossible diagnoses, e.g male/female only diagnoses</li>
+    </ul>
+    <li> Externally inconsistent values </li>
+    <ul>
+        <li> Mismatched values across tables</li>
+        <li> Mismatched formats, e.g year of birth has two digits instead of four digits </li>
+    </ul>
+    <li> Missing required variables </li>
+    <li> Reversed or switched values, e.g height/width </li>
+    <li> Values labeled incorrectly </li>
+    <li> Text diagnosis description does not match ICD Code </li>
+    <li> LOS and arrival/departure difference is mismatched </li>
+    <li> Outliers </li>
+        <ul>
+            <li> Lab Values: Flag records that do not fit correlation </li>
+            <li> Potentially cluster outliers within cohorts that apply a strong weighting towards averages, e.g pregnant women lab values</li>
+            <li> Unlikely diagnoses and comorbidities<li>
+        </ul>
+    <li> Mistyping </li>
 </ul>   
 
 ## Reference data sets
