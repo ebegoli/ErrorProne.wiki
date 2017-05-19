@@ -1,5 +1,19 @@
 # ErrorProne Project Description and Roadmap
 
+## WBS / Schedule
+
+<strong>ErrorProne</strong>
+<ol>
+    <li>Synthetic Dataset</li>
+    <ol>
+        <li>Acquire real dataset - Complete</li>
+        <li>Generative Model and Code to create synthetic dataset - in-progress</li>
+        <li>Error insertion code - in-progress</li>
+    </ol>
+    <li> Data Quality Algorithms</li>
+    <li> Demo - currently working on demo for VA</li>
+</ol>
+
 # Background
 
 # Implementation and reference data set
