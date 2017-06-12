@@ -11,11 +11,11 @@
         <li>Error insertion code - in-progress</li>
     </ol>
     <li> Data Quality Algorithms</li>
-    <ul>
+    <ol>
     <li> LSTM </li>
     <li> Logistic Regression </li>
     <li> K-Nearest Neighbors </li>
-    </ul>
+    </ol>
     <li> Demo - currently working on demo for VA</li>
 </ol>
 
