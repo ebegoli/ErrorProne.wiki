@@ -12,7 +12,7 @@
     </ol>
     <li> Data Quality Algorithms</li>
     <ol>
-    <li> LSTM </li>
+    <li> LSTM - in-progress </li>
     <li> Logistic Regression </li>
     <li> K-Nearest Neighbors </li>
     </ol>
